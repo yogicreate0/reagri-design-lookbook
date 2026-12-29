@@ -1,0 +1,191 @@
+{
+  "version": "10.0",
+  "brand": "ReAgri (NanoBee Bio Innovations)",
+  "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSekZp_FKr0fpY3kYel-OVVUu_6irjUjhyWGAI3pLVf6AI_wJw/viewform",
+  "global_vault_url": "https://drive.google.com/drive/folders/1HE9VS-VlI9HCR8L1CT0E3rpGYpTZLsux",
+  "styles": [
+    {
+      "code": "S01",
+      "badge": "NEW v10",
+      "title_en": "Visual Metaphor (Cannes Print Ad)",
+      "title_gu": "વિઝ્યુઅલ મેટાફોર (ગ્લોબલ પ્રિન્ટ એડ)",
+      "title_hi": "विजुअल मेटाफोर (ग्लोबल प्रिंट एड)",
+      "density": "ULTRA_CLEAN",
+      "category": ["ultra-clean", "viral"],
+      "best_for": "દાડમ / કેરી / ફળનું વજન-ચમક, પ્રીમિયમ બ્રાન્ડિંગ",
+      "desc_gu": "નીચે ૩ બોરિંગ પટ્ટીઓ બિલકુલ નહીં! માત્ર ૧ દમદાર ક્રિએટિવ આઇડિયા (જેમ કે સોનાના ત્રાજવે દાડમ) + પાવરફુલ હેડલાઇન + ડોઝ.",
+      "image": "assets/thumbs/S01.jpg",
+      "full_image": "assets/full/S01.jpg"
+    },
+    {
+      "code": "S02",
+      "badge": "NEW v10",
+      "title_en": "Giant Depth-Layered Typography",
+      "title_gu": "મોટા 3D અક્ષરો + પાક (Giant Typography)",
+      "title_hi": "जायंट 3D अक्षर + फसल (टाइपोग्राफी)",
+      "density": "ULTRA_CLEAN",
+      "category": ["ultra-clean", "viral"],
+      "best_for": "બટાટા / કપાસ / મગફળી — સ્ટેટસ પર તરત ધ્યાન ખેંચવા",
+      "desc_gu": "વિશાળ 3D ગુજરાતી/હિન્દી અક્ષરોની આગળ-પાછળથી છોડ અને તંતુમૂળ બહાર આવતા દેખાય — ઝીરો પટ્ટીઓ, ફૂલ ટ્રેન્ડિંગ લુક!",
+      "image": "assets/thumbs/S02.jpg",
+      "full_image": "assets/full/S02.jpg"
+    },
+    {
+      "code": "S03",
+      "badge": "EDITORIAL",
+      "title_en": "Agri-Magazine Cover Editorial",
+      "title_gu": "કૃષિ ક્રાંતિ મેગેઝિન કવર લુક",
+      "title_hi": "कृषि क्रांति मैगज़ीन कवर लुक",
+      "density": "BALANCED",
+      "category": ["balanced", "field"],
+      "best_for": "લીલોછમ પાક, ફૂલ-ફૂટ અને વહેલી સવારનું ખેતર",
+      "desc_gu": "નેશનલ જિયોગ્રાફિક સ્ટાઇલ સાઇડ-અલાઇન્ડ હેડલાઇન, સવારના તડકામાં અસલી ખેતર અને ક્લીન સાઇડ-સ્ટ્રિપ.",
+      "image": "assets/thumbs/S03.jpg",
+      "full_image": "assets/full/S03.jpg"
+    },
+    {
+      "code": "S04",
+      "badge": "SCIENCE",
+      "title_en": "X-Ray Magnifying Lens Science",
+      "title_gu": "એક્સ-રે મેગ્નિફાઇંગ લેન્સ સાયન્સ",
+      "title_hi": "एक्स-रे मैग्निफाइंग लेंस साइंस",
+      "density": "BALANCED",
+      "category": ["science", "balanced"],
+      "best_for": "મૂળ વિકાસ, તંતુમૂળ, ફૂગ અને જીવાતની વૈજ્ઞાનિક સમજ",
+      "desc_gu": "કાચના મેગ્નિફાઇંગ લેન્સથી જમીન નીચેના મૂળ કે પાનની અંદરની અસર નજીકથી ઝૂમ કરીને બતાવે.",
+      "image": "assets/thumbs/S04.jpg",
+      "full_image": "assets/full/S04.jpg"
+    },
+    {
+      "code": "S05",
+      "badge": "NEW v10",
+      "title_en": "Ultra-Minimal Global Luxury Hero",
+      "title_gu": "અલ્ટ્રા-મિનિમલ ગ્લોબલ લક્ઝરી લુક",
+      "title_hi": "अल्ट्रा-मिनिमल ग्लोबल लक्ज़री लुक",
+      "density": "ULTRA_CLEAN",
+      "category": ["ultra-clean"],
+      "best_for": "જીરું / માઇક્રોન્યુટ્રિઅન્ટ્સ / પ્રીમિયમ બ્રાન્ડ ઇમેજ",
+      "desc_gu": "Apple જેવી એકદમ ક્લીન જગ્યા, સોફ્ટ સ્ટુડિયો લાઇટ, એક અસલી પાકનો નમૂનો અને ઝીરો બોક્સ/પટ્ટી!",
+      "image": "assets/thumbs/S05.jpg",
+      "full_image": "assets/full/S05.jpg"
+    },
+    {
+      "code": "S06",
+      "badge": "VIRAL",
+      "title_en": "Viral Stop-Scroll Question Hook",
+      "title_gu": "વાયરલ સવાલ હૂક (Stop-Scroll)",
+      "title_hi": "वायरल सवाल हुक (स्टॉप-स्क्रॉल)",
+      "density": "ULTRA_CLEAN",
+      "category": ["ultra-clean", "viral"],
+      "best_for": "સુકારો, થ્રિપ્સ, બાફીયો — WhatsApp સ્ટેટસ પર રોકવા",
+      "desc_gu": "ખેડૂતના દિલને સ્પર્શી જાય એવો મોટો સીધો સવાલ + તરત જ વિઝ્યુઅલ જવાબ અને ચોખ્ખો ડોઝ.",
+      "image": "assets/thumbs/S06.jpg",
+      "full_image": "assets/full/S06.jpg"
+    },
+    {
+      "code": "S07",
+      "badge": "DEALER HERO",
+      "title_en": "Documentary Farmer / Dealer Quote",
+      "title_gu": "અસલી ડીલર / ખેડૂત ક્વોટ સ્ટોરી",
+      "title_hi": "असली डीलर / किसान कोट स्टोरी",
+      "density": "BALANCED",
+      "category": ["dealer", "field", "balanced"],
+      "best_for": "ડીલરના ફોટા સાથે સ્થાનિક વિશ્વાસ અને ભલામણ",
+      "desc_gu": "ખેતરમાં અસલી ડીલર કે ખેડૂતનો નેચરલ ફોટો + મોટા અવતરણ ચિહ્ન (“ ”) માં તેમનો વિશ્વાસ.",
+      "image": "assets/thumbs/S07.jpg",
+      "full_image": "assets/full/S07.jpg"
+    },
+    {
+      "code": "S08",
+      "badge": "BEFORE / AFTER",
+      "title_en": "Diagonal Slash Before / After",
+      "title_gu": "ત્રાંસી સ્લેશ પહેલાં vs પછી",
+      "title_hi": "तिरछी स्लैश पहले बनाम बाद",
+      "density": "BALANCED",
+      "category": ["before-after", "balanced"],
+      "best_for": "રોગિષ્ઠ પાકમાંથી લીલાછમ પાકનો સ્પષ્ટ ફરક બતાવવા",
+      "desc_gu": "ડાયનેમિક ત્રાંસી લાઇનમાં એક બાજુ નબળો/રોગગ્રસ્ત પાક અને બીજી બાજુ ReAgri નો લીલોછમ ચમત્કાર.",
+      "image": "assets/thumbs/S08.jpg",
+      "full_image": "assets/full/S08.jpg"
+    },
+    {
+      "code": "S09",
+      "badge": "ROOT POWER",
+      "title_en": "Asymmetric Living Root Cutaway",
+      "title_gu": "જીવંત તંતુમૂળ અને જમીન કટઅવે",
+      "title_hi": "जीवंत तंतुमूल और ज़मीन कटअवे",
+      "density": "BALANCED",
+      "category": ["science", "field", "balanced"],
+      "best_for": "10:40:10, BEE-VAM, BEE-NPK, 7-STAR, બટાટા-મગફળી",
+      "desc_gu": "ઉપર લીલો પાક અને જમીન નીચે સફેદ તંતુમૂળનું જાળું + સાઇડમાં ક્લીન ફાયદાની પટ્ટીઓ.",
+      "image": "assets/thumbs/S09.jpg",
+      "full_image": "assets/full/S09.jpg"
+    },
+    {
+      "code": "S10",
+      "badge": "PROTECTION",
+      "title_en": "Cinematic Bio-Shield Action",
+      "title_gu": "ચમકતું બાયો-શીલ્ડ રક્ષાકવચ",
+      "title_hi": "चमकता बायो-शील्ड रक्षाकवच",
+      "density": "BALANCED",
+      "category": ["science", "viral", "balanced"],
+      "best_for": "FUNGICIA, NEMATIA, CONVIA, AGRO-KILL, BEE-SICO",
+      "desc_gu": "લો-એંગલ સિનેમેટિક એક્શન શોટમાં ચમકતું સુરક્ષા કવચ ફૂગ, કૃમિ અને જીવાતને બહાર રોકતું દેખાય.",
+      "image": "assets/thumbs/S10.jpg",
+      "full_image": "assets/full/S10.jpg"
+    },
+    {
+      "code": "S11",
+      "badge": "DARK LUXURY",
+      "title_en": "Obsidian 3D Biotech Studio",
+      "title_gu": "ઓબ્સિડિયન ડાર્ક 3D બાયોટેક",
+      "title_hi": "ऑब्सिडियन डार्क 3D बायोटेक",
+      "density": "BALANCED",
+      "category": ["science", "balanced"],
+      "best_for": "neuPOWER ગ્રેડ્સ, NEU-CAB, BEE-MICRO, ટેકનોલોજી પ્રૂફ",
+      "desc_gu": "પ્રીમિયમ ડાર્ક બેકગ્રાઉન્ડમાં દાણા/ફળની અંદર સોનેરી મોલેક્યુલર સાયન્સ અને પાતળી કોલઆઉટ લાઇન્સ.",
+      "image": "assets/thumbs/S11.jpg",
+      "full_image": "assets/full/S11.jpg"
+    },
+    {
+      "code": "S12",
+      "badge": "JOURNEY",
+      "title_en": "1-2-3 Visual Crop Journey",
+      "title_gu": "1-2-3 તબક્કાવાર પાક ગાઇડ",
+      "title_hi": "1-2-3 चरणबद्ध फसल गाइड",
+      "density": "BALANCED",
+      "category": ["science", "balanced"],
+      "best_for": "Stage-Wise neuPOWER 5-ગ્રેડ સીરિઝ અને સંપૂર્ણ પાક ચક્ર",
+      "desc_gu": "વાવણીથી લણણી સુધી 01 → 02 → 03 તબક્કાવાર સ્પષ્ટ વિઝ્યુઅલ ગાઇડ.",
+      "image": "assets/thumbs/S12.jpg",
+      "full_image": "assets/full/S12.jpg"
+    }
+  ],
+  "inspiration_sites": [
+    {
+      "name": "Ads of the World",
+      "tag": "Best for S01 Visual Metaphor",
+      "url": "https://www.adsoftheworld.com/campaigns?medium=print"
+    },
+    {
+      "name": "Behance — FMCG & Packaging Ads",
+      "tag": "Best for S02 / S05 / S11 3D Key Visuals",
+      "url": "https://www.behance.net/search/projects/packaging%20advertising%20poster"
+    },
+    {
+      "name": "Pinterest — Creative Product Posters",
+      "tag": "Best for S02 Typography & S06 Viral Hooks",
+      "url": "https://www.pinterest.com/search/pins/?q=creative%20product%20manipulation%20poster%20ad"
+    },
+    {
+      "name": "Meta Ad Library (Live Brand Ads)",
+      "tag": "Spy Global Agri & FMCG Live Campaigns",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN"
+    },
+    {
+      "name": "Cosmos.so — Editorial Layouts",
+      "tag": "Best for S03 Magazine & S05 Minimal Luxury",
+      "url": "https://www.cosmos.so/search/poster%20design"
+    }
+  ]
+}

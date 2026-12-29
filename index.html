@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="gu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ReAgri Design Lookbook v10.0 — S01–S12 Global Poster Styles</title>
+  <meta name="description" content="ReAgri 4K Visual Style Lookbook (S01–S12) for Field Officers & Creative Studio. Pick a Style Code and submit in Google Form v4.0." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f4ee;
+      --surface: #ffffff;
+      --ink: #122117;
+      --muted: #526358;
+      --emerald: #0f4c2e;
+      --emerald-dark: #092e1c;
+      --gold: #c98a1c;
+      --gold-soft: #fdf4e3;
+      --border: rgba(18, 33, 23, 0.1);
+      --radius: 18px;
+      --shadow: 0 10px 30px rgba(15, 76, 46, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Plus Jakarta Sans", "Noto Sans Gujarati", system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--emerald-dark) 0%, var(--emerald) 65%, #19643d 100%);
+      color: #fff;
+      padding: 28px 18px 34px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-inner, .container {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .pill-v10 {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 4.5vw, 38px);
+      line-height: 1.2;
+      font-weight: 800;
+    }
+    .hero p {
+      margin: 0 0 18px;
+      max-width: 720px;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 15px;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-gold { background: #e8b343; color: #162318; }
+    .btn-glass { background: rgba(255, 255, 255, 0.14); color: #fff; border: 1px solid rgba(255, 255, 255, 0.28); }
+    .btn-emerald { background: var(--emerald); color: #fff; }
+    .btn-outline { background: transparent; color: var(--emerald); border: 1.5px solid var(--emerald); }
+
+    .container { padding: 22px 16px 56px; }
+
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 18px;
+      scrollbar-width: none;
+    }
+    .filter-bar::-webkit-scrollbar { display: none; }
+    .filter-btn {
+      flex: 0 0 auto;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .filter-btn[aria-pressed="true"] {
+      background: var(--emerald);
+      color: #fff;
+      border-color: var(--emerald);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-media {
+      position: relative;
+      background: #142219;
+      aspect-ratio: 9 / 16;
+      overflow: hidden;
+      cursor: zoom-in;
+      border: none;
+      padding: 0;
+      width: 100%;
+      display: block;
+    }
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-media:hover img { transform: scale(1.03); }
+    .code-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(9, 46, 28, 0.92);
+      color: #f4cc6c;
+      font-weight: 800;
+      font-size: 15px;
+      padding: 5px 11px;
+      border-radius: 10px;
+      border: 1px solid rgba(244, 204, 108, 0.55);
+      letter-spacing: 0.04em;
+    }
+    .badge-tag {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--emerald-dark);
+      font-weight: 800;
+      font-size: 11px;
+      padding: 4px 9px;
+      border-radius: 999px;
+    }
+    .density-tag {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      background: rgba(0, 0, 0, 0.72);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 8px;
+      backdrop-filter: blur(4px);
+    }
+    .card-body {
+      padding: 14px 15px 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-title-gu {
+      font-size: 16px;
+      font-weight: 800;
+      margin: 0 0 2px;
+      color: var(--ink);
+    }
+    .card-title-en {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--emerald);
+      margin: 0 0 8px;
+    }
+    .card-desc {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 10px;
+      flex: 1;
+    }
+    .best-for {
+      background: var(--gold-soft);
+      color: #6b4608;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+    .card-actions {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+    }
+    .card-actions .btn { padding: 9px 12px; font-size: 13px; }
+
+    .hub-section {
+      margin-top: 40px;
+      background: var(--surface);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+    .hub-section h2 { margin: 0 0 6px; font-size: 20px; }
+    .hub-section p { margin: 0 0 16px; font-size: 14px; color: var(--muted); }
+    .site-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+      gap: 12px;
+    }
+    .site-card {
+      display: block;
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 14px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .site-card:hover { border-color: var(--emerald); transform: translateY(-2px); }
+    .site-card strong { display: block; font-size: 14px; margin-bottom: 4px; color: var(--emerald-dark); }
+    .site-card span { font-size: 12px; color: var(--muted); }
+
+    /* Native Modal Lightbox obeying Modern Web Guidance */
+    dialog.lightbox {
+      border: none;
+      border-radius: 18px;
+      padding: 0;
+      max-width: min(94vw, 520px);
+      max-height: 92dvh;
+      background: #0d1811;
+      color: #fff;
+      overflow: hidden;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55);
+    }
+    dialog.lightbox:modal {
+      overscroll-behavior: contain;
+    }
+    dialog.lightbox::backdrop {
+      background: rgba(8, 16, 11, 0.78);
+      backdrop-filter: blur(5px);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+    .lb-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      background: #13251a;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .lb-head h1 { margin: 0; font-size: 16px; font-weight: 800; }
+    .lb-close {
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 6px 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .lb-body {
+      padding: 12px;
+      max-height: calc(92dvh - 118px);
+      overflow-y: auto;
+      text-align: center;
+    }
+    .lb-body img {
+      max-width: 100%;
+      max-height: 70dvh;
+      border-radius: 12px;
+      display: block;
+      margin: 0 auto;
+    }
+    .lb-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 16px;
+      background: #13251a;
+    }
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(90px);
+      background: var(--emerald-dark);
+      color: #fff;
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 13px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+      transition: transform 0.22s ease;
+      z-index: 999;
+    }
+    .toast.show { transform: translateX(-50%) translateY(0); }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      padding: 20px 16px 34px;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand-row">
+        <span class="pill-v10">✨ ReAgri 4K Visual Studio v10.0</span>
+        <span class="pill-v10">12 Global Ad Styles (S01–S12)</span>
+      </div>
+      <h1>ReAgri ગ્લોબલ ડિઝાઇન લુકબુક</h1>
+      <p>
+        ફોટા જોઈને ૨ સેકન્ડમાં તમારી મનપસંદ ડિઝાઇન સ્ટાઇલ (<strong>S01 થી S12</strong>) પસંદ કરો, કોડ કોપી કરો અને Google Form v4.0 માં પસંદ કરો!
+      </p>
+      <div class="hero-actions">
+        <a id="formCta" class="btn btn-gold" href="https://docs.google.com/forms/d/e/1FAIpQLSekZp_FKr0fpY3kYel-OVVUu_6irjUjhyWGAI3pLVf6AI_wJw/viewform" target="_blank" rel="noopener">📝 Google Form ખોલો</a>
+        <a id="vaultCta" class="btn btn-glass" href="https://drive.google.com/drive/folders/1HE9VS-VlI9HCR8L1CT0E3rpGYpTZLsux" target="_blank" rel="noopener">📂 Global Design Vault (Drive)</a>
+        <a class="btn btn-glass" href="assets/ReAgri_Style_Menu_Grid_v4.png" target="_blank" rel="noopener">🖼️ 1-Page Style Grid</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="filter-bar" role="group" aria-label="Filter styles">
+      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">બધી ૧૨ સ્ટાઇલ (All)</button>
+      <button type="button" class="filter-btn" data-filter="ultra-clean" aria-pressed="false">⚡ Ultra-Clean (ઝીરો પટ્ટી)</button>
+      <button type="button" class="filter-btn" data-filter="viral" aria-pressed="false">🔥 Viral / Bold</button>
+      <button type="button" class="filter-btn" data-filter="science" aria-pressed="false">🔬 Science &amp; Roots</button>
+      <button type="button" class="filter-btn" data-filter="dealer" aria-pressed="false">🤝 Dealer Hero</button>
+      <button type="button" class="filter-btn" data-filter="before-after" aria-pressed="false">⚔️ Before / After</button>
+    </div>
+
+    <section id="stylesGrid" class="grid" aria-live="polite"></section>
+
+    <section class="hub-section" id="inspirationHub">
+      <h2>🌍 ગ્લોબલ એડ ઇન્સ્પિરેશન હબ (Cross-Industry Style Transfer)</h2>
+      <p>
+        આ વેબસાઇટ્સ પરથી કોઈ પણ ગ્લોબલ બ્રાન્ડની ગમતી એડનો સ્ક્રીનશોટ લઈને <strong>00_Global_Design_Vault</strong> ફોલ્ડરમાં મૂકો અથવા Google Form માં અપલોડ કરો — ReAgri v10.0 AI માત્ર તેની ડિઝાઇન સ્ટાઇલ લઈને શુદ્ધ ગુજરાતી/હિન્દી ReAgri પોસ્ટર બનાવશે!
+      </p>
+      <div id="sitesGrid" class="site-grid"></div>
+    </section>
+  </main>
+
+  <dialog id="previewDialog" class="lightbox" closedby="any" aria-labelledby="lbTitle">
+    <div class="lb-head">
+      <h1 id="lbTitle">Style Preview</h1>
+      <form method="dialog">
+        <button type="submit" class="lb-close" autofocus>✕ બંધ કરો</button>
+      </form>
+    </div>
+    <div class="lb-body">
+      <img id="lbImg" src="" alt="" />
+    </div>
+    <div class="lb-foot">
+      <button type="button" id="lbCopyBtn" class="btn btn-gold">📋 Copy Code</button>
+      <a id="lbFormBtn" class="btn btn-emerald" href="https://docs.google.com/forms/d/e/1FAIpQLSekZp_FKr0fpY3kYel-OVVUu_6irjUjhyWGAI3pLVf6AI_wJw/viewform" target="_blank" rel="noopener">📝 આ સ્ટાઇલથી ફોર્મ ભરો</a>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <footer>
+    ReAgri • Reduce. Redefine. Reform. (NanoBee Bio Innovations) • Khedut Helpline: +91 72111 52523
+  </footer>
+
+  <script>
+    const grid = document.getElementById('stylesGrid');
+    const sitesGrid = document.getElementById('sitesGrid');
+    const dialog = document.getElementById('previewDialog');
+    const lbTitle = document.getElementById('lbTitle');
+    const lbImg = document.getElementById('lbImg');
+    const lbCopyBtn = document.getElementById('lbCopyBtn');
+    const toast = document.getElementById('toast');
+    let catalog = null;
+    let activeCode = '';
+
+    // Fallback light-dismiss for Safari (browsers without <dialog closedby>)
+    if (!('closedBy' in HTMLDialogElement.prototype)) {
+      const outside = (e, d) => {
+        const r = d.getBoundingClientRect();
+        return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+      };
+      let downOutside = false;
+      dialog.addEventListener('pointerdown', (e) => { downOutside = outside(e, dialog); });
+      dialog.addEventListener('pointerup', (e) => { if (downOutside && outside(e, dialog)) dialog.close(); });
+    }
+    dialog.addEventListener('close', () => { dialog.returnValue = ''; });
+
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => toast.classList.remove('show'), 2200);
+    }
+
+    async function copyCode(code) {
+      try {
+        await navigator.clipboard.writeText(code);
+        showToast(`✅ ${code} કોપી થયો! હવે Google Form માં પસંદ કરો.`);
+      } catch {
+        showToast(`સ્ટાઇલ કોડ: ${code}`);
+      }
+    }
+
+    function openPreview(item) {
+      activeCode = item.code;
+      lbTitle.textContent = `${item.code} — ${item.title_gu}`;
+      lbImg.src = item.full_image || item.image;
+      lbImg.alt = `${item.code} ${item.title_en}`;
+      lbCopyBtn.textContent = `📋 Copy ${item.code}`;
+      dialog.showModal();
+    }
+
+    lbCopyBtn.addEventListener('click', () => copyCode(activeCode));
+
+    function renderCards(filter = 'all') {
+      if (!catalog) return;
+      const items = filter === 'all'
+        ? catalog.styles
+        : catalog.styles.filter((s) => (s.category || []).includes(filter));
+
+      grid.innerHTML = '';
+      items.forEach((s, idx) => {
+        const card = document.createElement('article');
+        card.className = 'card';
+        const prioAttr = idx < 2 ? 'fetchpriority="high"' : 'loading="lazy"';
+        const densityLabel = s.density === 'ULTRA_CLEAN' ? '⚡ Ultra-Clean (ઝીરો પટ્ટી)' : '📋 Balanced Info';
+        card.innerHTML = `
+          <button type="button" class="card-media" aria-label="Zoom ${s.code} ${s.title_en}">
+            <img src="${s.image}" alt="${s.code} ${s.title_en}" width="540" height="960" ${prioAttr} />
+            <span class="code-tag">${s.code}</span>
+            <span class="badge-tag">${s.badge}</span>
+            <span class="density-tag">${densityLabel}</span>
+          </button>
+          <div class="card-body">
+            <h2 class="card-title-gu">${s.title_gu}</h2>
+            <p class="card-title-en">${s.title_en}</p>
+            <p class="card-desc">${s.desc_gu}</p>
+            <div class="best-for">🎯 બેસ્ટ: ${s.best_for}</div>
+            <div class="card-actions">
+              <button type="button" class="btn btn-emerald copy-btn">📋 Copy ${s.code}</button>
+              <button type="button" class="btn btn-outline zoom-btn">🔍 Zoom</button>
+            </div>
+          </div>
+        `;
+        card.querySelector('.card-media').addEventListener('click', () => openPreview(s));
+        card.querySelector('.zoom-btn').addEventListener('click', () => openPreview(s));
+        card.querySelector('.copy-btn').addEventListener('click', () => copyCode(s.code));
+        grid.appendChild(card);
+      });
+    }
+
+    document.querySelectorAll('.filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+        btn.setAttribute('aria-pressed', 'true');
+        renderCards(btn.dataset.filter);
+      });
+    });
+
+    fetch('styles_catalog.json')
+      .then((r) => r.json())
+      .then((data) => {
+        catalog = data;
+        renderCards('all');
+        sitesGrid.innerHTML = (data.inspiration_sites || []).map((site) => `
+          <a class="site-card" href="${site.url}" target="_blank" rel="noopener">
+            <strong>↗ ${site.name}</strong>
+            <span>${site.tag}</span>
+          </a>
+        `).join('');
+      })
+      .catch(() => {
+        grid.innerHTML = '<p>Unable to load styles catalog.</p>';
+      });
+  </script>
+</body>
+</html>
