@@ -11,7 +11,10 @@
       "title_gu": "હાઈ-સ્પીડ લક્ઝરી CGI (લિક્વિડ સ્પ્લેશ)",
       "title_hi": "हाई-स्पीड लक्ज़री CGI (लिक्विड स्प्लैश)",
       "density": "ULTRA_CLEAN",
-      "category": ["ultra-clean", "viral"],
+      "category": [
+        "ultra-clean",
+        "viral"
+      ],
       "best_for": "દાડમ / કેરી / ફળનું વજન-ચમક, ₹50-લાખ એજન્સી લુક",
       "desc_gu": "બિહાન્સ/કેન્સ લેવલ ડાર્ક સ્ટુડિયો લાઇટિંગ, હવામાં અટકેલા રસના ટીપાં અને સ્વિસ એડિટોરિયલ ટાઇપોગ્રાફી — ઝીરો AI ક્લિશે, ઝીરો પટ્ટી!",
       "image": "assets/thumbs/S01.jpg",
@@ -24,7 +27,10 @@
       "title_gu": "નેશનલ જિયોગ્રાફિક સિનેમેટિક લાઇટિંગ",
       "title_hi": "नेशनल जियोग्राफिक सिनेमैटिक लाइटिंग",
       "density": "ULTRA_CLEAN",
-      "category": ["ultra-clean", "science"],
+      "category": [
+        "ultra-clean",
+        "science"
+      ],
       "best_for": "બટાટા / મગફળી / તંતુમૂળ — પ્રીમિયમ IMAX સ્ટાઇલ",
       "desc_gu": "ડાર્ક જમીનમાં સૂર્યના સોનેરી કિરણ સાથે ચમકતા જીવંત મૂળ અને ફ્લેટ મોડર્ન એડિટોરિયલ અક્ષરો — ઝીરો જૂના 3D WordArt!",
       "image": "assets/thumbs/S02.jpg",
@@ -37,7 +43,10 @@
       "title_gu": "કૃષિ ક્રાંતિ મેગેઝિન કવર (બ્રાઇટ ડેલાઇટ)",
       "title_hi": "कृषि क्रांति मैगज़ीन कवर (ब्राइट डेलाइट)",
       "density": "BALANCED",
-      "category": ["balanced", "field"],
+      "category": [
+        "balanced",
+        "field"
+      ],
       "best_for": "લીલોછમ પાક, ફૂલ-ફૂટ અને સવારના તડકામાં અસલી ખેતર",
       "desc_gu": "Monocle / National Geographic સ્ટાઇલ બ્રાઇટ સવારનું ખેતર, ડાબી બાજુ બોલ્ડ હેડલાઇન અને જમણી સાઇડ ફ્રોસ્ટેડ એડિટોરિયલ પેનલ — ઝીરો બોટમ ૩-પટ્ટી!",
       "image": "assets/thumbs/S03.jpg",
@@ -50,7 +59,10 @@
       "title_gu": "ઓપ્ટિકલ મેગ્નિફાઇંગ લેન્સ સાયન્સ (સ્વિસ લુક)",
       "title_hi": "ऑप्टिकल मैग्निफाइंग लेंस साइंस (स्विस लुक)",
       "density": "BALANCED",
-      "category": ["science", "balanced"],
+      "category": [
+        "science",
+        "balanced"
+      ],
       "best_for": "મૂળ વિકાસ, તંતુમૂળ, બાફીયો, ફૂગ અને જીવાતનું વૈજ્ઞાનિક પ્રૂફ",
       "desc_gu": "Apple / Dyson સ્ટાઇલ ક્લીન ડેલાઇટ બેકડ્રોપ પર અસલી કાચના મેગ્નિફાઇંગ લેન્સથી મૂળ અને પાકની આરપાર સાયન્સ સ્ટોરી!",
       "image": "assets/thumbs/S04.jpg",
@@ -63,7 +75,9 @@
       "title_gu": "અલ્ટ્રા-મિનિમલ ગ્લોબલ લક્ઝરી લુક",
       "title_hi": "अल्ट्रा-मिनिमल ग्लोबल लक्ज़री लुक",
       "density": "ULTRA_CLEAN",
-      "category": ["ultra-clean"],
+      "category": [
+        "ultra-clean"
+      ],
       "best_for": "જીરું / માઇક્રોન્યુટ્રિઅન્ટ્સ / પ્રીમિયમ બ્રાન્ડ ઇમેજ",
       "desc_gu": "Apple જેવી એકદમ ક્લીન જગ્યા, સોફ્ટ સ્ટુડિયો લાઇટ, એક અસલી પાકનો નમૂનો અને ઝીરો બોક્સ/પટ્ટી!",
       "image": "assets/thumbs/S05.jpg",
@@ -76,11 +90,17 @@
       "title_gu": "વાયરલ સવાલ હૂક (Stop-Scroll)",
       "title_hi": "वायरल सवाल हुक (स्टॉप-स्क्रॉल)",
       "density": "ULTRA_CLEAN",
-      "category": ["ultra-clean", "viral"],
+      "category": [
+        "ultra-clean",
+        "viral"
+      ],
       "best_for": "સુકારો, થ્રિપ્સ, બાફીયો — WhatsApp સ્ટેટસ પર રોકવા",
       "desc_gu": "ખેડૂતના દિલને સ્પર્શી જાય એવો મોટો સીધો સવાલ + તરત જ વિઝ્યુઅલ જવાબ અને ચોખ્ખો ડોઝ.",
       "image": "assets/thumbs/S06.jpg",
-      "full_image": "assets/full/S06.jpg"
+      "full_image": "assets/full/S06.jpg",
+      "example_product": "AGRO KILL™ × Chilli (મરચી)",
+      "sample_badge": "v10.2 Ultimate 4K (98/100)",
+      "summary": "Ogilvy / Apple high-key daylight stop-scroll Gujarati question with crystal water-mist botanical payoff & zero bottom pills."
     },
     {
       "code": "S07",
@@ -89,7 +109,11 @@
       "title_gu": "ગોલ્ડન-અવર ખેડૂત / ડીલર ક્વોટ સિનેમા",
       "title_hi": "गोल्डन-आवर किसान / डीलर कोट सिनेमा",
       "density": "BALANCED",
-      "category": ["dealer", "field", "balanced"],
+      "category": [
+        "dealer",
+        "field",
+        "balanced"
+      ],
       "best_for": "ખેડૂત અને ડીલરના અસલી ચહેરા સાથે ભાવનાત્મક ભરોસો",
       "desc_gu": "Ogilvy / Tanishq લેવલ 85mm ગોલ્ડન-અવર ફિલ્મ ફોટોગ્રાફી, મોટા ગોલ્ડન અવતરણ ચિહ્ન (“ ”) અને નેચરલ હ્યુમન સ્કેલ પેક!",
       "image": "assets/thumbs/S07.jpg",
@@ -102,11 +126,17 @@
       "title_gu": "ત્રાંસી સ્લેશ પહેલાં vs પછી",
       "title_hi": "तिरछी स्लैश पहले बनाम बाद",
       "density": "BALANCED",
-      "category": ["before-after", "balanced"],
+      "category": [
+        "before-after",
+        "balanced"
+      ],
       "best_for": "રોગિષ્ઠ પાકમાંથી લીલાછમ પાકનો સ્પષ્ટ ફરક બતાવવા",
       "desc_gu": "ડાયનેમિક ત્રાંસી લાઇનમાં એક બાજુ નબળો/રોગગ્રસ્ત પાક અને બીજી બાજુ ReAgri નો લીલોછમ ચમત્કાર.",
       "image": "assets/thumbs/S08.jpg",
-      "full_image": "assets/full/S08.jpg"
+      "full_image": "assets/full/S08.jpg",
+      "example_product": "BEE MICRO™ × Tomato (ટામેટાં)",
+      "sample_badge": "v10.2 Ultimate 4K (98/100)",
+      "summary": "Leica sunlit architectural diagonal glass-prism Before/After slice with sleek પહેલાં/પછી tags & frosted editorial proof strip."
     },
     {
       "code": "S09",
@@ -115,7 +145,11 @@
       "title_gu": "જીવંત તંતુમૂળ અને જમીન કટઅવે",
       "title_hi": "जीवंत तंतुमूल और ज़मीन कटअवे",
       "density": "BALANCED",
-      "category": ["science", "field", "balanced"],
+      "category": [
+        "science",
+        "field",
+        "balanced"
+      ],
       "best_for": "10:40:10, BEE-VAM, BEE-NPK, 7-STAR, બટાટા-મગફળી",
       "desc_gu": "ઉપર લીલો પાક અને જમીન નીચે સફેદ તંતુમૂળનું જાળું + સાઇડમાં ક્લીન ફાયદાની પટ્ટીઓ.",
       "image": "assets/thumbs/S09.jpg",
@@ -128,7 +162,11 @@
       "title_gu": "ચમકતું બાયો-શીલ્ડ રક્ષાકવચ",
       "title_hi": "चमकता बायो-शील्ड रक्षाकवच",
       "density": "BALANCED",
-      "category": ["science", "viral", "balanced"],
+      "category": [
+        "science",
+        "viral",
+        "balanced"
+      ],
       "best_for": "FUNGICIA, NEMATIA, CONVIA, AGRO-KILL, BEE-SICO",
       "desc_gu": "લો-એંગલ સિનેમેટિક એક્શન શોટમાં ચમકતું સુરક્ષા કવચ ફૂગ, કૃમિ અને જીવાતને બહાર રોકતું દેખાય.",
       "image": "assets/thumbs/S10.jpg",
@@ -141,7 +179,10 @@
       "title_gu": "ઓબ્સિડિયન ડાર્ક 3D બાયોટેક",
       "title_hi": "ऑब्सिडियन डार्क 3D बायोटेक",
       "density": "BALANCED",
-      "category": ["science", "balanced"],
+      "category": [
+        "science",
+        "balanced"
+      ],
       "best_for": "neuPOWER ગ્રેડ્સ, NEU-CAB, BEE-MICRO, ટેકનોલોજી પ્રૂફ",
       "desc_gu": "પ્રીમિયમ ડાર્ક બેકગ્રાઉન્ડમાં દાણા/ફળની અંદર સોનેરી મોલેક્યુલર સાયન્સ અને પાતળી કોલઆઉટ લાઇન્સ.",
       "image": "assets/thumbs/S11.jpg",
@@ -154,7 +195,10 @@
       "title_gu": "1-2-3 તબક્કાવાર પાક ગાઇડ",
       "title_hi": "1-2-3 चरणबद्ध फसल गाइड",
       "density": "BALANCED",
-      "category": ["science", "balanced"],
+      "category": [
+        "science",
+        "balanced"
+      ],
       "best_for": "Stage-Wise neuPOWER 5-ગ્રેડ સીરિઝ અને સંપૂર્ણ પાક ચક્ર",
       "desc_gu": "વાવણીથી લણણી સુધી 01 → 02 → 03 તબક્કાવાર સ્પષ્ટ વિઝ્યુઅલ ગાઇડ.",
       "image": "assets/thumbs/S12.jpg",
